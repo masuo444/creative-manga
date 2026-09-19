@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://creative-manga.fomusglobal.com/sitemap.xml
+Sitemap: https://creative-manga.fomus.jp/sitemap.xml
